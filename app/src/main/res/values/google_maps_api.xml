@@ -1,0 +1,4 @@
+<resources>
+    <!-- TODO: Before delivering your app, you should replace "YOUR_KEY_HERE" with your own Google Maps API key. -->
+    <string name="google_maps_key" templateMergeStrategy="preserve" translatable="false">AIzaSyBCYcSPt_mAdGAJmFLGvYujouhdCK-J_08</string>
+</resources>
